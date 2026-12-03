@@ -1,0 +1,21 @@
+- Denser muscles
+  - Fast twitch: faster speed, power
+  - Slow twitch: More endurance
+- More voluminous muscles without exercise
+- Eagle eyes
+- Natural Kevlar armored skin
+- hyper-masculine
+  - No hair
+- Cartilage plates additional armor
+- Skin is tough enough to survive vacuum
+- Enhanced spacial reasoning
+- Enhanced coordination and reaction speed
+- Abstract thinking ability reduced
+- 230 cm tall
+- Narrowed abstract reasoning but enhanced tactical intelligence and initiative, zero capacity for questions of purpose, legitimacy, or moral abstraction. It is brilliant at tactical problems but struggles with strategic thinking. It never feels leashed, the questions about orders simply does not form. From outside it reads as discipline.
+- Brains adapt. Plasticity lets a soldier's brain take on roles it was never designed for, and any such development is labeled "defective" and is sent to the nutrition-synthesis machine.
+
+# In use
+- Fighting wars
+- Uses a 20 mm rifle with either a sabot for armor piecing or explosive rounds
+- Uses a laser cannon artillery that is controlled by computers for precise aiming. Requires coolant that is liquid from -200 degrees and 1000 degrees with very high latent specific heat.

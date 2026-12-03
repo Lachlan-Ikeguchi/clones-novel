@@ -1,0 +1,9 @@
+A stark contrast: monotonous, mundane farm life, with the slow and subtle effects of war seen from the civilian perspective. The plot is the delta: repetition trains the reader to the routine, and the war becomes legible only as deviation from pattern. The weather gets three paragraphs; the war bulletin gets one sentence: that ratio is the commentary.
+
+The protagonist: a farmer clone producing food for human and clone consumption. Jaded and almost unemotional, a "just following orders" demeanor, head down, works the farm. Pre-disappointed: every deviation is noted with fatigue, not alarm. He perceives everything and concludes nothing; the reader does all the moralizing.
+
+The farm: on Furrow, Harrow Agri's colony world. The company owns the farm; elite humans own the company; the clones are tools and low-cost employees who manage it. The accounting is the satire: clones booked as equipment on depreciation schedules or as headcount on payroll, whichever is cheaper that quarter. It is the shock absorber between corporate demand and field reality, including signing the disposal paperwork for its own kind.
+
+The war arrives as line items: quotas up, inputs scarce, harvests diverted to procurement, transports' nav lights over the field at night, a human farmhand's funeral with the district present while the same week's recycled clone gets a ledger entry. Time is measured in harvests: the war is "the fifth harvest of the war." Its best year may be the war's year: guaranteed procurement while margins accrue upstream. Quiet civilian complicity without a single wicked act.
+
+The ending: it survives. The routine simply outlasts everything: the next planting cycle, the quota report filed. The book ends in the same bureaucratic language as Book 1, pointed at nothing: a filed report. Indifference as the truer horror.
